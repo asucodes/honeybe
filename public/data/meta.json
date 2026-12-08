@@ -4,21 +4,21 @@
   "cadence_hours": 6,
   "scoring": "population v1 (HackerOne signals)",
   "slop_experimental": true,
-  "generated_at": "2026-12-07T08:18:32.058082+00:00",
+  "generated_at": "2026-12-08T02:03:50.063432+00:00",
   "stats": {
-    "count": 217,
+    "count": 218,
     "score": {
       "min": 0.0,
-      "median": 41.9,
-      "max": 67.8
+      "median": 42.5,
+      "max": 67.7
     },
     "will_pay": {
-      "green": 106,
-      "yellow": 91,
-      "red": 20,
+      "green": 109,
+      "yellow": 88,
+      "red": 21,
       "unknown": 0
     },
-    "high_confidence": 213
+    "high_confidence": 214
   },
   "files": {
     "programs": "data/programs.json",
